@@ -1,0 +1,41 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Quinnipiac confidential game footage
+videos/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.m4v
+
+# Generated analysis and match data
+outputs/
+data/
+runs/
+
+# AI model weights
+models/
+*.pt
+*.onnx
+*.mlpackage/
+*.mlmodel
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Private credentials
+.env
+.env.*
+
+# Mac system files
+.DS_Store
