@@ -1,0 +1,97 @@
+{
+  "venue": "Quinnipiac home soccer field",
+  "status": "provisional image estimate",
+  "units": "yards",
+  "meters_per_yard": 0.9144,
+  "length": 120,
+  "width": 75,
+  "origin": "upper left of supplied overhead photo, ID 1",
+  "x_axis": "right",
+  "y_axis": "down",
+  "center": [
+    60,
+    37.5
+  ],
+  "center_circle_radius": 10,
+  "penalty_spots": [
+    [
+      12,
+      37.5
+    ],
+    [
+      108,
+      37.5
+    ]
+  ],
+  "goal_area_depth": 6,
+  "goal_area_width": 20,
+  "penalty_area_depth": 18,
+  "penalty_area_width": 44,
+  "landmarks": {
+    "1": [
+      0,
+      0
+    ],
+    "2": [
+      0,
+      15.5
+    ],
+    "5": [
+      0,
+      59.5
+    ],
+    "6": [
+      0,
+      75
+    ],
+    "10": [
+      18,
+      15.5
+    ],
+    "13": [
+      18,
+      59.5
+    ],
+    "14": [
+      60,
+      0
+    ],
+    "15": [
+      60,
+      27.5
+    ],
+    "16": [
+      60,
+      47.5
+    ],
+    "17": [
+      60,
+      75
+    ],
+    "18": [
+      102,
+      15.5
+    ],
+    "21": [
+      102,
+      59.5
+    ],
+    "25": [
+      120,
+      0
+    ],
+    "26": [
+      120,
+      15.5
+    ],
+    "29": [
+      120,
+      59.5
+    ],
+    "30": [
+      120,
+      75
+    ]
+  },
+  "warning": "Reference geometry only. Confirm orientation and calibrate each moving camera view separately."
+}
